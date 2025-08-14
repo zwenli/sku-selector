@@ -35,10 +35,6 @@ const specMappers: SpecMapperType[] = [
     skuId: "1714881799060066306",
   },
   {
-    specCombination: ["紫色", "套餐一", "128G"],
-    skuId: "1714881799060066307",
-  },
-  {
     specCombination: ["紫色", "套餐二", "128G"],
     skuId: "1714881799060066308",
   },
