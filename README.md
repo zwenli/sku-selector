@@ -8,7 +8,7 @@
 
 ## 技术栈
 
-- **前端框架**: React 18 + TypeScript
+- **前端框架**: React 19 + TypeScript
 - **构建工具**: Vite
 - **样式方案**: Tailwind CSS
 - **代码规范**: ESLint + Biome
