@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useCallback } from "react";
 import {
   SpecAdjoinMatrix,
   type SpecMapperType,
@@ -61,7 +61,7 @@ export function SkuSelector() {
       )
     : null;
 
-  const handleClick = (
+  const handleClick = useCallback((
     isAvailable: boolean,
     optionValue: string,
     index: number,
@@ -70,7 +70,7 @@ export function SkuSelector() {
     selectedSpec[index] =
       selectedSpec[index] === optionValue ? "" : optionValue;
     setSelectedSpec([...selectedSpec]);
-  };
+  }, [selectedSpec]);
 
   console.log("render: ", selectedSpec);
   return (
